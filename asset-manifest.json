@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Tourism/static/css/main.0a16140e.css",
+    "main.js": "/Tourism/static/js/main.8815b4b1.js",
+    "static/js/453.993cd427.chunk.js": "/Tourism/static/js/453.993cd427.chunk.js",
+    "index.html": "/Tourism/index.html",
+    "main.0a16140e.css.map": "/Tourism/static/css/main.0a16140e.css.map",
+    "main.8815b4b1.js.map": "/Tourism/static/js/main.8815b4b1.js.map",
+    "453.993cd427.chunk.js.map": "/Tourism/static/js/453.993cd427.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0a16140e.css",
+    "static/js/main.8815b4b1.js"
+  ]
+}
